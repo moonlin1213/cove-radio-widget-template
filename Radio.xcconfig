@@ -1,0 +1,3 @@
+// Choose a unique prefix before signing on a physical device.
+RADIO_ID = org.example.PocketRadio
+RADIO_GROUP = group.$(RADIO_ID)

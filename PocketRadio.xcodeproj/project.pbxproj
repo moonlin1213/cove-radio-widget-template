@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C33C20805CD1EA759234303 /* cove-radio-medium.webp in Resources */ = {isa = PBXBuildFile; fileRef = E6D925194327DDB5A5418E47 /* cove-radio-medium.webp */; };
+		2B6A186A226D14901DC50B6C /* Moon.wav in Resources */ = {isa = PBXBuildFile; fileRef = C9E1002EA0F1E5A07977FA70 /* Moon.wav */; };
+		33334D625001B891225A3ECD /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = E429A483F3E36191EF6C2552 /* Player.swift */; };
+		4385BF3382B6AD980FD923A0 /* RadioIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85031C3D38326AFFE2178C6B /* RadioIntent.swift */; };
+		58747D9A1E74CDB603F1FC33 /* Chime.wav in Resources */ = {isa = PBXBuildFile; fileRef = CA35E6F21BB315812B13CDC6 /* Chime.wav */; };
+		7104E30E5F51D4A6026BC9E3 /* RadioWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A719E917AF29093A00CDA3 /* RadioWidget.swift */; };
+		92AED8F48A691FC0FD41975D /* FusionPixel.otf in Resources */ = {isa = PBXBuildFile; fileRef = E1EED55A4C15F74E3BE15B1F /* FusionPixel.otf */; };
+		9AE5B1B76F198C167F3FE4BB /* RadioDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E8B1504DEC4E3E33B2BA96 /* RadioDisplay.swift */; };
+		C7851B28201497EEAA165B74 /* PocketRadioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5003534A209B7ED8A93AD35 /* PocketRadioApp.swift */; };
+		DA0886F8F7C39267ED9E7484 /* cove-radio-medium.webp in Resources */ = {isa = PBXBuildFile; fileRef = E6D925194327DDB5A5418E47 /* cove-radio-medium.webp */; };
+		E9F904F3A5CD4058873C9955 /* RadioWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8F221F86498C349E16C8BF23 /* RadioWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EAA056919B5963F24916026E /* FusionPixel.otf in Resources */ = {isa = PBXBuildFile; fileRef = E1EED55A4C15F74E3BE15B1F /* FusionPixel.otf */; };
+		EB392D0F9B678B1E19E204F4 /* RadioIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85031C3D38326AFFE2178C6B /* RadioIntent.swift */; };
+		F16E8FBCC6BC9FE319B38713 /* RadioDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E8B1504DEC4E3E33B2BA96 /* RadioDisplay.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		76026B21E1AE8B5C2189E8F8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BAC2B71A39DF04AE65549CC1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38C347126785E6672F46B8C4;
+			remoteInfo = RadioWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4ED784EEEF12B1F3487F1072 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E9F904F3A5CD4058873C9955 /* RadioWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1DA25222EB287BFD91C1D3CF /* PocketRadio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PocketRadio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		50DE06D68D2C9DD30DE1A5E4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		65E8B1504DEC4E3E33B2BA96 /* RadioDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioDisplay.swift; sourceTree = "<group>"; };
+		85031C3D38326AFFE2178C6B /* RadioIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioIntent.swift; sourceTree = "<group>"; };
+		8F221F86498C349E16C8BF23 /* RadioWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RadioWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D83C64FDE80FEFF2B919807 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A5003534A209B7ED8A93AD35 /* PocketRadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketRadioApp.swift; sourceTree = "<group>"; };
+		B7A719E917AF29093A00CDA3 /* RadioWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioWidget.swift; sourceTree = "<group>"; };
+		BEF745664DFC6A039EF86F76 /* Radio.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Radio.xcconfig; sourceTree = "<group>"; };
+		C9E1002EA0F1E5A07977FA70 /* Moon.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Moon.wav; sourceTree = "<group>"; };
+		CA35E6F21BB315812B13CDC6 /* Chime.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Chime.wav; sourceTree = "<group>"; };
+		E1EED55A4C15F74E3BE15B1F /* FusionPixel.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FusionPixel.otf; sourceTree = "<group>"; };
+		E429A483F3E36191EF6C2552 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		E6D925194327DDB5A5418E47 /* cove-radio-medium.webp */ = {isa = PBXFileReference; path = "cove-radio-medium.webp"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3B88BDC0C4C0350396058438 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CA35E6F21BB315812B13CDC6 /* Chime.wav */,
+				E6D925194327DDB5A5418E47 /* cove-radio-medium.webp */,
+				E1EED55A4C15F74E3BE15B1F /* FusionPixel.otf */,
+				C9E1002EA0F1E5A07977FA70 /* Moon.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4A78D0CE73F65C67486A9019 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DA25222EB287BFD91C1D3CF /* PocketRadio.app */,
+				8F221F86498C349E16C8BF23 /* RadioWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		743B59538713B74B69429E58 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				65E8B1504DEC4E3E33B2BA96 /* RadioDisplay.swift */,
+				85031C3D38326AFFE2178C6B /* RadioIntent.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9DA0AA93524162A423E45BD7 = {
+			isa = PBXGroup;
+			children = (
+				EBC4160E868AD44BA87C972C /* App */,
+				C4914782F83A35F6FECFF254 /* cove-radio-widget-template */,
+				3B88BDC0C4C0350396058438 /* Resources */,
+				743B59538713B74B69429E58 /* Shared */,
+				E76D0BF14FF27DBF8298AF50 /* Widget */,
+				4A78D0CE73F65C67486A9019 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4914782F83A35F6FECFF254 /* cove-radio-widget-template */ = {
+			isa = PBXGroup;
+			children = (
+				BEF745664DFC6A039EF86F76 /* Radio.xcconfig */,
+			);
+			name = "cove-radio-widget-template";
+			path = .;
+			sourceTree = "<group>";
+		};
+		E76D0BF14FF27DBF8298AF50 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				50DE06D68D2C9DD30DE1A5E4 /* Info.plist */,
+				B7A719E917AF29093A00CDA3 /* RadioWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		EBC4160E868AD44BA87C972C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9D83C64FDE80FEFF2B919807 /* Info.plist */,
+				E429A483F3E36191EF6C2552 /* Player.swift */,
+				A5003534A209B7ED8A93AD35 /* PocketRadioApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		38C347126785E6672F46B8C4 /* RadioWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5AB11EFF704B0102AD80C34 /* Build configuration list for PBXNativeTarget "RadioWidget" */;
+			buildPhases = (
+				89E8BBC2CB1E8F81F45E72F5 /* Sources */,
+				656879693169FF4CEF18CA9B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RadioWidget;
+			packageProductDependencies = (
+			);
+			productName = RadioWidget;
+			productReference = 8F221F86498C349E16C8BF23 /* RadioWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BDC329ED3BA48FC49E170F30 /* PocketRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 64CFEA3240BC451F54528779 /* Build configuration list for PBXNativeTarget "PocketRadio" */;
+			buildPhases = (
+				553E5D6CA5C1F790C38D0D89 /* Sources */,
+				76637E24A0A02AFC7B4FDC89 /* Resources */,
+				4ED784EEEF12B1F3487F1072 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1341FB234124FFFD70C3CB36 /* PBXTargetDependency */,
+			);
+			name = PocketRadio;
+			packageProductDependencies = (
+			);
+			productName = PocketRadio;
+			productReference = 1DA25222EB287BFD91C1D3CF /* PocketRadio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BAC2B71A39DF04AE65549CC1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					38C347126785E6672F46B8C4 = {
+						ProvisioningStyle = Automatic;
+					};
+					BDC329ED3BA48FC49E170F30 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B510A0DDAFC7DAD0896C34F3 /* Build configuration list for PBXProject "PocketRadio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9DA0AA93524162A423E45BD7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4A78D0CE73F65C67486A9019 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDC329ED3BA48FC49E170F30 /* PocketRadio */,
+				38C347126785E6672F46B8C4 /* RadioWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		656879693169FF4CEF18CA9B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EAA056919B5963F24916026E /* FusionPixel.otf in Resources */,
+				0C33C20805CD1EA759234303 /* cove-radio-medium.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76637E24A0A02AFC7B4FDC89 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58747D9A1E74CDB603F1FC33 /* Chime.wav in Resources */,
+				92AED8F48A691FC0FD41975D /* FusionPixel.otf in Resources */,
+				2B6A186A226D14901DC50B6C /* Moon.wav in Resources */,
+				DA0886F8F7C39267ED9E7484 /* cove-radio-medium.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		553E5D6CA5C1F790C38D0D89 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33334D625001B891225A3ECD /* Player.swift in Sources */,
+				C7851B28201497EEAA165B74 /* PocketRadioApp.swift in Sources */,
+				9AE5B1B76F198C167F3FE4BB /* RadioDisplay.swift in Sources */,
+				EB392D0F9B678B1E19E204F4 /* RadioIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89E8BBC2CB1E8F81F45E72F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F16E8FBCC6BC9FE319B38713 /* RadioDisplay.swift in Sources */,
+				4385BF3382B6AD980FD923A0 /* RadioIntent.swift in Sources */,
+				7104E30E5F51D4A6026BC9E3 /* RadioWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1341FB234124FFFD70C3CB36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38C347126785E6672F46B8C4 /* RadioWidget */;
+			targetProxy = 76026B21E1AE8B5C2189E8F8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		017BD44A07C8FE725AB5A3B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Radio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		342C6E28518257F79AEF30EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BEF745664DFC6A039EF86F76 /* Radio.xcconfig */;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RADIO_ID).widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A2E32FBED301920E0004941 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BEF745664DFC6A039EF86F76 /* Radio.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RADIO_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) RADIO_HOST";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7EA5FD5BF78F9EF01AC01D72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BEF745664DFC6A039EF86F76 /* Radio.xcconfig */;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RADIO_ID).widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB53EED5019E714E07B5043D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Radio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D28A61E0D94149262869F34B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BEF745664DFC6A039EF86F76 /* Radio.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RADIO_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) RADIO_HOST";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		64CFEA3240BC451F54528779 /* Build configuration list for PBXNativeTarget "PocketRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D28A61E0D94149262869F34B /* Debug */,
+				3A2E32FBED301920E0004941 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B510A0DDAFC7DAD0896C34F3 /* Build configuration list for PBXProject "PocketRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB53EED5019E714E07B5043D /* Debug */,
+				017BD44A07C8FE725AB5A3B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5AB11EFF704B0102AD80C34 /* Build configuration list for PBXNativeTarget "RadioWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EA5FD5BF78F9EF01AC01D72 /* Debug */,
+				342C6E28518257F79AEF30EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BAC2B71A39DF04AE65549CC1 /* Project object */;
+}
