@@ -2,6 +2,7 @@ name: Android widget
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths: ['android/**', 'Resources/**', '.github/workflows/android.yml']
   pull_request:
     paths: ['android/**', 'Resources/**', '.github/workflows/android.yml']
@@ -35,13 +36,18 @@ jobs:
           target: google_apis
           disable-animations: true
           working-directory: android
-          script: ./gradlew --no-daemon connectedDebugAndroidTest
+          script: |
+            ./gradlew --no-daemon connectedDebugAndroidTest
+            ./gradlew --no-daemon installDebug
+            python3 tests/launcher_smoke.py
       - name: Keep test results
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: android-test-results
-          path: android/app/build/reports/androidTests/
+          path: |
+            android/app/build/reports/androidTests/
+            android/app/build/outputs/launcher/
           if-no-files-found: ignore
       - name: Keep a test-installable build
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
