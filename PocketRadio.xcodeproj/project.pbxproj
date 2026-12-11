@@ -11,6 +11,7 @@
 		2B6A186A226D14901DC50B6C /* Moon.wav in Resources */ = {isa = PBXBuildFile; fileRef = C9E1002EA0F1E5A07977FA70 /* Moon.wav */; };
 		33334D625001B891225A3ECD /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = E429A483F3E36191EF6C2552 /* Player.swift */; };
 		4385BF3382B6AD980FD923A0 /* RadioIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85031C3D38326AFFE2178C6B /* RadioIntent.swift */; };
+		4FB1D8AAD28263F8ACF48E16 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9CA77A5CEFC4BFDF82DEEAF9 /* Assets.xcassets */; };
 		58747D9A1E74CDB603F1FC33 /* Chime.wav in Resources */ = {isa = PBXBuildFile; fileRef = CA35E6F21BB315812B13CDC6 /* Chime.wav */; };
 		7104E30E5F51D4A6026BC9E3 /* RadioWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A719E917AF29093A00CDA3 /* RadioWidget.swift */; };
 		92AED8F48A691FC0FD41975D /* FusionPixel.otf in Resources */ = {isa = PBXBuildFile; fileRef = E1EED55A4C15F74E3BE15B1F /* FusionPixel.otf */; };
@@ -53,6 +54,7 @@
 		65E8B1504DEC4E3E33B2BA96 /* RadioDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioDisplay.swift; sourceTree = "<group>"; };
 		85031C3D38326AFFE2178C6B /* RadioIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioIntent.swift; sourceTree = "<group>"; };
 		8F221F86498C349E16C8BF23 /* RadioWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RadioWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CA77A5CEFC4BFDF82DEEAF9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9D83C64FDE80FEFF2B919807 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A5003534A209B7ED8A93AD35 /* PocketRadioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketRadioApp.swift; sourceTree = "<group>"; };
 		B7A719E917AF29093A00CDA3 /* RadioWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioWidget.swift; sourceTree = "<group>"; };
@@ -127,6 +129,7 @@
 		EBC4160E868AD44BA87C972C /* App */ = {
 			isa = PBXGroup;
 			children = (
+				9CA77A5CEFC4BFDF82DEEAF9 /* Assets.xcassets */,
 				9D83C64FDE80FEFF2B919807 /* Info.plist */,
 				E429A483F3E36191EF6C2552 /* Player.swift */,
 				A5003534A209B7ED8A93AD35 /* PocketRadioApp.swift */,
@@ -226,6 +229,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4FB1D8AAD28263F8ACF48E16 /* Assets.xcassets in Resources */,
 				58747D9A1E74CDB603F1FC33 /* Chime.wav in Resources */,
 				92AED8F48A691FC0FD41975D /* FusionPixel.otf in Resources */,
 				2B6A186A226D14901DC50B6C /* Moon.wav in Resources */,
@@ -304,7 +308,7 @@
 				CODE_SIGN_ENTITLEMENTS = Radio.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -417,7 +421,7 @@
 				CODE_SIGN_ENTITLEMENTS = Radio.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
