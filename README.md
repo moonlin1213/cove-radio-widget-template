@@ -4,7 +4,7 @@
 
 ![播放内置铃音时的中号收音机](docs/preview.png)
 
-**选择你的系统**　[iPhone 安装步骤](#iphone-安装步骤) · [Android 安装、试听和桌面设置](android/README.md)
+**选择你的系统**　[iPhone 安装步骤](#iphone-安装步骤) · [Android 安装、试听和桌面设置](android/README.md) · [查看 Android 15 桌面播放截图](docs/android-home.png)
 
 ## iPhone 安装步骤
 
