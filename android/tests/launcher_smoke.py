@@ -64,16 +64,31 @@ def main():
             break
         adb("shell","input","swipe",w//2,h*4//5,w//2,h//4,350)
     else: raise AssertionError("Settings did not offer widget pinning")
-    for _ in range(5):
+    pinned=False
+    for attempt in range(6):
         ui=tree()
-        choices=[n for n in ui.iter("node") if n.get("text","").lower() in ("add","add automatically","添加","自动添加")]
+        (OUT/f"pin-{attempt}.xml").write_text(ET.tostring(ui,encoding="unicode"))
+        # Pixel Launcher uses “Add to Home screen” on some Android releases.
+        choices=[n for n in ui.iter("node") if n.get("clickable")=="true" and
+                 (n.get("resource-id","").split("/")[-1] in ("add_button","add_item_button","button1") or
+                  any(v.lower().strip() in ("add","add automatically","add to home screen","添加","自动添加")
+                      for v in [n.get("text",""),n.get("content-desc","")]))]
+        if not choices:
+            choices=[n for n in ui.iter("node") if n.get("text","").strip().lower() in
+                     ("add automatically","add to home screen","add") and n.get("class","").endswith("Button")]
         if choices:
-            tap(choices[-1])
-            break
-        if find(ui,"音乐") is not None:break
-    adb("shell","input","keyevent","KEYCODE_HOME")
-    for _ in range(5):
-        e=find(tree(),"音乐")
+            tap(choices[-1]);pinned=True;break
+        if find(ui,"音乐") is not None:pinned=True;break
+    assert pinned,"No launcher pin confirmation control found"
+    time.sleep(1)
+    (OUT/"binding.txt").write_text(adb("shell","dumpsys","appwidget"))
+    # Pinning can leave the app in front or automatically select a new Home page.
+    if not any("launcher" in n.get("package","") for n in tree().iter("node")):
+        adb("shell","input","keyevent","KEYCODE_HOME")
+    for attempt in range(6):
+        ui=tree()
+        (OUT/f"home-{attempt}.xml").write_text(ET.tostring(ui,encoding="unicode"))
+        e=find(ui,"音乐")
         if e is not None:break
         adb("shell","input","swipe",w*4//5,h//2,w//5,h//2,400)
     else: raise AssertionError("Launcher did not display the placed Pocket Radio widget")
