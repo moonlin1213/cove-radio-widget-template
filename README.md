@@ -1,10 +1,12 @@
 # Pocket Radio · 口袋收音机
 
-一个可以接入自己播放器的 iPhone 中号桌面小组件。木壳、浅色像素液晶屏和四枚黄铜旋钮来自我的 Cove 电台。播放时液晶屏亮起，当前旋钮有一圈暖光。轻点面板空白处会打开配套 App。
+一个可以接入自己播放器的桌面收音机，提供 iPhone 中号组件和 Android 4 × 2 组件。木壳、浅色像素液晶屏和四枚黄铜旋钮来自我的 Cove 电台。播放时液晶屏亮起，当前旋钮有一圈暖光。轻点面板空白处会打开配套 App。
 
 ![播放内置铃音时的中号收音机](docs/preview.png)
 
-## 先让收音机响起来
+**选择你的系统**　[iPhone 安装步骤](#iphone-安装步骤) · [Android 安装、试听和桌面设置](android/README.md)
+
+## iPhone 安装步骤
 
 1. 在装有 Xcode 的 Mac 上打开 [PocketRadio.xcodeproj](PocketRadio.xcodeproj)，选 **PocketRadio** 和一台 iOS 17 或更高版本的 iPhone 模拟器，点运行。工程已附在仓库里。
 2. 在 App 中点任意频道的「试听」。节目单地址留空时会播放内置的两段铃音 Chime 和 Moon。你可以在这里改频道名、旋钮字母和音源，点「保存频道」更新桌面。
